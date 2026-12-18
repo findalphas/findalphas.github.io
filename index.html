@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b2034">
+<link rel="icon" type="image/png" sizes="200x200" href="./assets/findalphas.png">
+<link rel="apple-touch-icon" href="./assets/findalphas.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="./assets/favicon.svg">
+<title>FindAlphas · 投资研究与开源项目</title>
+<meta name="description" content="用数据和代码研究投资。浏览中国二级市场投资人物图谱、Z 哥研究台和研究笔记。">
+<link rel="stylesheet" href="./assets/site.css">
+</head>
+<body id="top">
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+
+</svg>
+<div class="wrap">
+<header>
+<a class="brand" href="#top"><span class="brandmark"><img src="./assets/findalphas.png" alt="" width="200" height="200"></span>FindAlphas</a>
+<nav aria-label="主页导航"><a href="#projects">项目</a><a href="#writing">笔记</a><a href="#about">关于</a><a href="https://github.com/findalphas">GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a></nav>
+</header>
+<main>
+<section class="hero">
+<div class="intro">
+<div class="hello">你好，我是</div>
+<h1>FindAlphas<span>.</span></h1>
+<p>我用数据和代码研究投资。这里记录我做的开源工具、交互图表，以及对市场和投资方法的思考。</p>
+<div class="links"><a class="button" href="#projects">浏览项目 <span aria-hidden="true">↓</span></a><a href="#writing">读研究笔记 <span aria-hidden="true">→</span></a></div>
+</div>
+<img class="heroart" src="./assets/ridge.svg" alt="">
+</section>
+<section id="projects">
+<div class="heading"><h2>精选项目</h2><span>Selected projects</span></div>
+<div class="grid">
+<article>
+<a class="poster chart" href="./investors/index.html" aria-label="查看投资人物交互档案"><img alt="" width="3000" height="4000" src="./assets/investors.png"></a>
+<div class="info">
+<div class="kicker">数据可视化 <span>/</span> 52 位投资人物</div>
+<h3>中国二级市场投资人物图谱</h3>
+<p>从一张四象限图出发，逐人查看收益从哪段记录算来，再比较同期的回撤、夏普与 Alpha。</p>
+<div class="links"><a href="./investors/index.html">交互研究 <span aria-hidden="true">→</span></a><a href="./assets/investors.png">查看高清原图 <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+</div>
+</article>
+<article>
+<a class="poster studio" href="./assets/studio.png" aria-label="放大模拟报告截图"><img src="./assets/studio.png" alt=""></a>
+<div class="info">
+<div class="kicker">开源工具 <span>/</span> Python · Codex Skill</div>
+<h3>Z 哥研究台</h3>
+<p>把直播纪要和历史行情放在一起，复盘股票与 ETF 的买点，查找反面证据和判断失效的条件。</p>
+<div class="links"><a href="https://github.com/findalphas/zettaranc-skill">GitHub 源码 <svg aria-hidden="true"><use href="#arrow"/></svg></a><a href="./assets/studio.png">模拟报告截图 <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+</div>
+</article>
+</div>
+</section>
+<section id="writing">
+<div class="heading"><h2>研究笔记</h2><span>Research notes</span></div>
+<details><summary><span class="topic">数据口径</span><strong>为什么一只基金会有两个年化收益率？</strong></summary>
+<div class="note"><p>同一只基金，起点差半个月，结果就会不同。以富国天惠 A/B 为例，从 2005 年 11 月 16 日成立到 2025 年末，累计净值增长率为 1,707.99%，按实际天数折算年化约 15.47%。</p>
+<p>要和月度指数对齐，我从 2005 年 11 月末取第一个净值，接下来 241 个完整月的年化为 15.49%。要回答“成立后表现如何”，我会选前者。要估计市场风险和基金的关系，我会用后者。</p>
+<a href="https://www.fullgoal.com.cn/wbs-file/fund_report/20260331/CN_50100000_161005_FB010010_20260002.pdf#page=8">富国天惠 2025 年报 ↗</a></div></details>
+<details><summary><span class="topic">研究方法</span><strong>连续两段跑赢，能说明投资能力持续吗？</strong></summary>
+<div class="note"><p>如果一月和二月各做一次三年回测，两次结果共享 35 个月。两张好看的成绩单，可能都来自同一段行情。</p><p>我把 2020 至 2025 年拆成前后两段，再看两次市场调整后的 Alpha。9 位有完整数据的经理中，3 位两段点估计均为正。再考虑三类风格暴露，剩下 2 位。两人后期的市场模型区间都跨过零，样本还不足以确认持续性。</p>
+<a href="./investors/index.html">打开跨期检验 →</a></div></details>
+</section>
+<section id="about"><div class="heading"><h2>关于我</h2><span>About</span></div>
+<p>我在 GitHub 上使用 FindAlphas 这个名字。做研究时，我习惯先把问题画出来，再沿着时间、样本和原始出处逐一核对。</p>
+<a href="https://github.com/findalphas">我的 GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+</section>
+</main>
+<footer><span>FindAlphas　·　研究记录仅供交流</span><a href="#top">回到顶部 ↑</a></footer>
+</div></body></html>
